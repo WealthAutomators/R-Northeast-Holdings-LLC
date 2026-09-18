@@ -1,0 +1,1805 @@
+{
+  "generatedAt": "2026-09-18T11:58:45.768Z",
+  "count": 54,
+  "results": [
+    {
+      "slug": "electric-kettle",
+      "query": "kettle",
+      "assetId": "asset_139",
+      "libraryName": "Tea Kettle",
+      "productType": "Kettle",
+      "category": "Kitchen & Dining",
+      "subcategory": "Cookware",
+      "description": "A kettle for boiling water for tea and coffee.",
+      "visualDescription": "Tea Kettle. Photographed against a plain, uncluttered background; bright overall, dominant tones white, orange, muted orange; landscape format.",
+      "tags": [
+        "kitchen",
+        "kettle",
+        "tea",
+        "cooking",
+        "stovetop"
+      ],
+      "materials": [
+        "metal"
+      ],
+      "designTags": [
+        "modern",
+        "rustic",
+        "studio"
+      ],
+      "attributes": [
+        "metal",
+        "stovetop",
+        "boiling"
+      ],
+      "image": "/products/electric-kettle-1.jpg",
+      "sourcePath": "images/kitchen-dining/tea-kettle-001.jpg"
+    },
+    {
+      "slug": "coffee-grinder",
+      "query": "coffee grinder",
+      "assetId": "asset_127",
+      "libraryName": "Coffee Grinder",
+      "productType": "Coffee Grinder",
+      "category": "Kitchen & Dining",
+      "subcategory": "Coffee & Tea",
+      "description": "A grinder used to mill coffee beans before brewing.",
+      "visualDescription": "Coffee Grinder. Photographed against a plain, uncluttered background; dark overall, dominant tones black, orange; portrait format.",
+      "tags": [
+        "kitchen",
+        "coffee",
+        "grinder",
+        "brewing",
+        "morning"
+      ],
+      "materials": [],
+      "designTags": [
+        "dark",
+        "rustic",
+        "studio"
+      ],
+      "attributes": [
+        "grinding",
+        "coffee",
+        "handle"
+      ],
+      "image": "/products/coffee-grinder-1.jpg",
+      "sourcePath": "images/kitchen-dining/coffee-grinder-001.jpg"
+    },
+    {
+      "slug": "bath-towel-set",
+      "query": "bath towel",
+      "assetId": "asset_078",
+      "libraryName": "Bath Towel Set",
+      "productType": "Bath Towel",
+      "category": "Gifts & General Lifestyle",
+      "subcategory": "Bath & Body",
+      "description": "Folded bath towels presented as a set.",
+      "visualDescription": "Bath Towel Set. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones light grey, grey, white; square format.",
+      "tags": [
+        "gifts",
+        "towel",
+        "bath",
+        "home",
+        "spa"
+      ],
+      "materials": [
+        "cotton"
+      ],
+      "designTags": [
+        "coastal",
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "studio"
+      ],
+      "attributes": [
+        "cotton",
+        "folded",
+        "bath"
+      ],
+      "image": "/products/bath-towel-set-1.jpg",
+      "sourcePath": "images/gifts-lifestyle/bath-towel-set-001.jpg"
+    },
+    {
+      "slug": "standing-desk-lamp",
+      "query": "desk light",
+      "assetId": "asset_045",
+      "libraryName": "LED Desk Light",
+      "productType": "Desk Light",
+      "category": "Electronics & Tech",
+      "subcategory": "Lighting",
+      "description": "An adjustable task light for a desk or workbench.",
+      "visualDescription": "LED Desk Light. Photographed against an in-context setting with surrounding detail; light overall, dominant tones red, muted purple, blue; landscape format.",
+      "tags": [
+        "electronics",
+        "lamp",
+        "desk",
+        "light",
+        "workspace"
+      ],
+      "materials": [],
+      "designTags": [
+        "dark",
+        "lifestyle",
+        "minimal",
+        "modern"
+      ],
+      "attributes": [
+        "led",
+        "adjustable arm",
+        "task lighting"
+      ],
+      "image": "/products/standing-desk-lamp-1.jpg",
+      "sourcePath": "images/electronics/clip-desk-light-001.jpg"
+    },
+    {
+      "slug": "leather-wallet",
+      "query": "wallet",
+      "assetId": "asset_011",
+      "libraryName": "Leather Wallet",
+      "productType": "Wallet",
+      "category": "Accessories",
+      "subcategory": "Small Leather Goods",
+      "description": "A folding leather wallet with card slots and a note section.",
+      "visualDescription": "Leather Wallet. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones charcoal, white, muted blue; landscape format.",
+      "tags": [
+        "accessories",
+        "wallet",
+        "leather",
+        "edc",
+        "gift"
+      ],
+      "materials": [
+        "leather"
+      ],
+      "designTags": [
+        "dark",
+        "lifestyle",
+        "minimal",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "leather",
+        "bifold",
+        "everyday carry"
+      ],
+      "image": "/products/leather-wallet-1.jpg",
+      "sourcePath": "images/accessories/leather-wallet-002.jpg"
+    },
+    {
+      "slug": "yoga-mat",
+      "query": "yoga mat",
+      "assetId": "asset_076",
+      "libraryName": "Yoga Mat",
+      "productType": "Yoga Mat",
+      "category": "Fitness & Wellness",
+      "subcategory": "Yoga",
+      "description": "A rollable exercise mat used for yoga, stretching and floor work.",
+      "visualDescription": "Yoga Mat. Photographed against a plain, uncluttered background; bright overall, dominant tones white, blue; landscape format.",
+      "tags": [
+        "fitness",
+        "yoga",
+        "mat",
+        "wellness",
+        "exercise"
+      ],
+      "materials": [],
+      "designTags": [
+        "colorful",
+        "lifestyle",
+        "minimal",
+        "studio"
+      ],
+      "attributes": [
+        "rolled",
+        "non-slip surface",
+        "yoga"
+      ],
+      "image": "/products/yoga-mat-1.jpg",
+      "sourcePath": "images/fitness-wellness/yoga-mat-001.jpg"
+    },
+    {
+      "slug": "essential-oil-diffuser",
+      "query": "home fragrance diffuser",
+      "assetId": "asset_115",
+      "libraryName": "Reed Diffuser",
+      "productType": "Home Fragrance Diffuser",
+      "category": "Home & Living",
+      "subcategory": "Home Fragrance",
+      "description": "A reed diffuser bottle with rattan sticks, used to scent a room continuously.",
+      "visualDescription": "Reed Diffuser. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones muted orange, yellow, orange; portrait format.",
+      "tags": [
+        "home",
+        "fragrance",
+        "diffuser",
+        "decor",
+        "bathroom"
+      ],
+      "materials": [
+        "glass"
+      ],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "glass",
+        "fragrance",
+        "reeds"
+      ],
+      "image": "/products/essential-oil-diffuser-1.jpg",
+      "sourcePath": "images/home-living/reed-diffuser-001.jpg"
+    },
+    {
+      "slug": "sunglasses-classic",
+      "query": "sunglasses",
+      "assetId": "asset_016",
+      "libraryName": "Sunglasses",
+      "productType": "Sunglasses",
+      "category": "Accessories",
+      "subcategory": "Eyewear",
+      "description": "Tinted sunglasses with a moulded frame for bright conditions.",
+      "visualDescription": "Sunglasses. Photographed against an in-context setting with surrounding detail; light overall, dominant tones blue, orange; square format.",
+      "tags": [
+        "accessories",
+        "sunglasses",
+        "eyewear",
+        "summer",
+        "style"
+      ],
+      "materials": [],
+      "designTags": [
+        "coastal",
+        "editorial",
+        "lifestyle",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "tinted lenses",
+        "frames",
+        "eyewear"
+      ],
+      "image": "/products/sunglasses-classic-1.jpg",
+      "sourcePath": "images/accessories/sunglasses-001.jpg"
+    },
+    {
+      "slug": "hearth-throw-blanket",
+      "query": "throw blanket",
+      "assetId": "asset_109",
+      "libraryName": "Knit Throw Blanket",
+      "productType": "Throw Blanket",
+      "category": "Home & Living",
+      "subcategory": "Soft Furnishing",
+      "description": "A knitted throw blanket for draping over a sofa arm or the end of a bed.",
+      "visualDescription": "Knit Throw Blanket. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones orange, yellow; landscape format.",
+      "tags": [
+        "home",
+        "blanket",
+        "throw",
+        "cozy",
+        "living-room"
+      ],
+      "materials": [
+        "knit"
+      ],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "rustic"
+      ],
+      "attributes": [
+        "knit",
+        "textile",
+        "soft"
+      ],
+      "image": "/products/hearth-throw-blanket-1.jpg",
+      "sourcePath": "images/home-living/knit-throw-blanket-001.jpg"
+    },
+    {
+      "slug": "millwork-table-lamp",
+      "query": "table lamp",
+      "assetId": "asset_098",
+      "libraryName": "Ceramic Table Lamp",
+      "productType": "Table Lamp",
+      "category": "Home & Living",
+      "subcategory": "Lighting",
+      "description": "A table lamp with a ceramic base and a simple shade, sized for bedside tables and console styling.",
+      "visualDescription": "Ceramic Table Lamp. Photographed against an in-context setting with surrounding detail; light overall, dominant tones light grey, orange, grey; portrait format.",
+      "tags": [
+        "home",
+        "lighting",
+        "lamp",
+        "decor",
+        "bedside"
+      ],
+      "materials": [
+        "ceramic"
+      ],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "modern",
+        "neutral"
+      ],
+      "attributes": [
+        "ceramic",
+        "lighting",
+        "bedside"
+      ],
+      "image": "/products/millwork-table-lamp-1.jpg",
+      "sourcePath": "images/home-living/ceramic-table-lamp-001.jpg"
+    },
+    {
+      "slug": "stoneware-floor-vase",
+      "query": "vase",
+      "assetId": "asset_108",
+      "libraryName": "Glass Bud Vase",
+      "productType": "Bud Vase",
+      "category": "Home & Living",
+      "subcategory": "Decor",
+      "description": "A slim glass vase for single stems and short arrangements on a shelf or dining table.",
+      "visualDescription": "Glass Bud Vase. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones charcoal, yellow, white; square format.",
+      "tags": [
+        "home",
+        "decor",
+        "vase",
+        "glass",
+        "flowers"
+      ],
+      "materials": [
+        "glass"
+      ],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "minimal",
+        "neutral"
+      ],
+      "attributes": [
+        "glass",
+        "decor",
+        "tabletop"
+      ],
+      "image": "/products/stoneware-floor-vase-1.jpg",
+      "sourcePath": "images/home-living/glass-bud-vase-002.jpg"
+    },
+    {
+      "slug": "charcoal-art-print",
+      "query": "art print",
+      "assetId": "asset_118",
+      "libraryName": "Art Print",
+      "productType": "Art Print",
+      "category": "Home & Living",
+      "subcategory": "Decor",
+      "description": "A figurative art print, suited to framing and wall display.",
+      "visualDescription": "Art Print. Photographed against an in-context setting with surrounding detail; light overall, dominant tones yellow, muted yellow; square format.",
+      "tags": [
+        "home",
+        "art",
+        "print",
+        "wall",
+        "decor"
+      ],
+      "materials": [],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "minimal",
+        "modern"
+      ],
+      "attributes": [
+        "print",
+        "framed display",
+        "wall"
+      ],
+      "image": "/products/charcoal-art-print-1.jpg",
+      "sourcePath": "images/home-living/art-print-001.jpg"
+    },
+    {
+      "slug": "wool-lounge-cushion",
+      "query": "cushion",
+      "assetId": "asset_113",
+      "libraryName": "Linen Cushion Cover",
+      "productType": "Cushion",
+      "category": "Home & Living",
+      "subcategory": "Soft Furnishing",
+      "description": "A woven cushion that layers onto a sofa, armchair or bed.",
+      "visualDescription": "Linen Cushion Cover. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones charcoal, black, red; landscape format.",
+      "tags": [
+        "home",
+        "cushion",
+        "pillow",
+        "living-room",
+        "textile"
+      ],
+      "materials": [
+        "linen"
+      ],
+      "designTags": [
+        "coastal",
+        "lifestyle",
+        "minimal",
+        "neutral"
+      ],
+      "attributes": [
+        "linen",
+        "textile",
+        "cover"
+      ],
+      "image": "/products/wool-lounge-cushion-1.jpg",
+      "sourcePath": "images/home-living/linen-cushion-cover-002.jpg"
+    },
+    {
+      "slug": "woven-storage-basket",
+      "query": "storage basket",
+      "assetId": "asset_122",
+      "libraryName": "Woven Storage Basket",
+      "productType": "Storage Basket",
+      "category": "Home & Living",
+      "subcategory": "Storage",
+      "description": "A woven basket for storing blankets, toys or laundry in a living space.",
+      "visualDescription": "Woven Storage Basket. Photographed against an in-context setting with surrounding detail; light overall, dominant tones grey, light grey, yellow; landscape format.",
+      "tags": [
+        "home",
+        "storage",
+        "basket",
+        "organization",
+        "woven"
+      ],
+      "materials": [
+        "seagrass"
+      ],
+      "designTags": [
+        "coastal",
+        "lifestyle",
+        "neutral",
+        "rustic"
+      ],
+      "attributes": [
+        "woven",
+        "seagrass",
+        "storage"
+      ],
+      "image": "/products/woven-storage-basket-1.jpg",
+      "sourcePath": "images/home-living/woven-storage-basket-001.jpg"
+    },
+    {
+      "slug": "entry-wall-hooks",
+      "query": "wall hooks",
+      "assetId": "asset_102",
+      "libraryName": "Coat Hooks",
+      "productType": "Wall Hooks",
+      "category": "Home & Living",
+      "subcategory": "Entryway",
+      "description": "Wall-mounted hooks for hanging coats, bags and keys.",
+      "visualDescription": "Coat Hooks. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones orange; landscape format.",
+      "tags": [
+        "home",
+        "hooks",
+        "entryway",
+        "storage",
+        "hallway"
+      ],
+      "materials": [],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "rustic"
+      ],
+      "attributes": [
+        "wall-mounted",
+        "hanging",
+        "entry"
+      ],
+      "image": "/products/entry-wall-hooks-1.jpg",
+      "sourcePath": "images/home-living/coat-hooks-001.jpg"
+    },
+    {
+      "slug": "linen-bedding-set",
+      "query": "bedding set",
+      "assetId": "asset_111",
+      "libraryName": "Linen Bedding Set",
+      "productType": "Bedding Set",
+      "category": "Home & Living",
+      "subcategory": "Bedding",
+      "description": "Layered bed linen in a made-up bed, suited to bedroom and bedding collections.",
+      "visualDescription": "Linen Bedding Set. Photographed against an in-context setting with surrounding detail; light overall, dominant tones orange, light grey, muted blue; landscape format.",
+      "tags": [
+        "home",
+        "bedding",
+        "linen",
+        "bedroom",
+        "textile"
+      ],
+      "materials": [
+        "linen"
+      ],
+      "designTags": [
+        "coastal",
+        "editorial",
+        "lifestyle",
+        "minimal",
+        "neutral"
+      ],
+      "attributes": [
+        "linen",
+        "bedroom",
+        "textile"
+      ],
+      "image": "/products/linen-bedding-set-1.jpg",
+      "sourcePath": "images/home-living/linen-bedding-set-001.jpg"
+    },
+    {
+      "slug": "stoneware-dinner-plates",
+      "query": "dinner plate",
+      "assetId": "asset_138",
+      "libraryName": "Stoneware Dinner Plate",
+      "productType": "Dinner Plate",
+      "category": "Kitchen & Dining",
+      "subcategory": "Tableware",
+      "description": "A stoneware dinner plate for everyday table settings.",
+      "visualDescription": "Stoneware Dinner Plate. Photographed against an in-context setting with surrounding detail; light overall, dominant tones light grey, orange, muted yellow; square format.",
+      "tags": [
+        "kitchen",
+        "plate",
+        "dining",
+        "ceramic",
+        "tableware"
+      ],
+      "materials": [
+        "ceramic",
+        "stoneware"
+      ],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "rustic",
+        "studio"
+      ],
+      "attributes": [
+        "stoneware",
+        "ceramic",
+        "tableware"
+      ],
+      "image": "/products/stoneware-dinner-plates-1.jpg",
+      "sourcePath": "images/kitchen-dining/stoneware-dinner-plate-002.jpg"
+    },
+    {
+      "slug": "stem-wine-glasses",
+      "query": "wine glass",
+      "assetId": "asset_141",
+      "libraryName": "Wine Glass",
+      "productType": "Wine Glass",
+      "category": "Kitchen & Dining",
+      "subcategory": "Drinkware",
+      "description": "A stemmed glass for serving wine.",
+      "visualDescription": "Wine Glass. Photographed against a plain, uncluttered background; bright overall, dominant tones white, muted blue, muted purple; portrait format.",
+      "tags": [
+        "kitchen",
+        "wine",
+        "glass",
+        "drinkware",
+        "dining"
+      ],
+      "materials": [
+        "glass"
+      ],
+      "designTags": [
+        "editorial",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "stemmed",
+        "glass",
+        "drinkware"
+      ],
+      "image": "/products/stem-wine-glasses-1.jpg",
+      "sourcePath": "images/kitchen-dining/wine-glass-001.jpg"
+    },
+    {
+      "slug": "walnut-cutting-board",
+      "query": "cutting board",
+      "assetId": "asset_143",
+      "libraryName": "Wooden Serving Board",
+      "productType": "Cutting Board",
+      "category": "Kitchen & Dining",
+      "subcategory": "Kitchen Tools",
+      "description": "A wooden board used for prepping ingredients or serving cheese and charcuterie.",
+      "visualDescription": "Wooden Serving Board. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones orange, light grey; landscape format.",
+      "tags": [
+        "kitchen",
+        "board",
+        "wood",
+        "serving",
+        "prep"
+      ],
+      "materials": [
+        "wood"
+      ],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "neutral",
+        "rustic"
+      ],
+      "attributes": [
+        "wood",
+        "serving",
+        "prep"
+      ],
+      "image": "/products/walnut-cutting-board-1.jpg",
+      "sourcePath": "images/kitchen-dining/wooden-cutting-board-002.jpg"
+    },
+    {
+      "slug": "everyday-ceramic-mug",
+      "query": "mug",
+      "assetId": "asset_125",
+      "libraryName": "Ceramic Mug",
+      "productType": "Mug",
+      "category": "Kitchen & Dining",
+      "subcategory": "Drinkware",
+      "description": "A ceramic mug for coffee or tea, with a rounded body and a looped handle.",
+      "visualDescription": "Ceramic Mug. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones blue; landscape format.",
+      "tags": [
+        "kitchen",
+        "mug",
+        "coffee",
+        "ceramic",
+        "drinkware"
+      ],
+      "materials": [
+        "ceramic",
+        "stoneware"
+      ],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "rustic",
+        "studio"
+      ],
+      "attributes": [
+        "ceramic",
+        "stoneware",
+        "drinkware"
+      ],
+      "image": "/products/everyday-ceramic-mug-1.jpg",
+      "sourcePath": "images/kitchen-dining/ceramic-mug-001.jpg"
+    },
+    {
+      "slug": "glazed-serving-bowl",
+      "query": "serving bowl",
+      "assetId": "asset_135",
+      "libraryName": "Serving Bowl",
+      "productType": "Serving Bowl",
+      "category": "Kitchen & Dining",
+      "subcategory": "Tableware",
+      "description": "A wide bowl for serving salads, pasta or sides at the table.",
+      "visualDescription": "Serving Bowl. Photographed against an in-context setting with surrounding detail; light overall, dominant tones light grey, red; landscape format.",
+      "tags": [
+        "kitchen",
+        "bowl",
+        "serving",
+        "ceramic",
+        "dining"
+      ],
+      "materials": [
+        "ceramic"
+      ],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "rustic"
+      ],
+      "attributes": [
+        "ceramic",
+        "serving",
+        "tableware"
+      ],
+      "image": "/products/glazed-serving-bowl-1.jpg",
+      "sourcePath": "images/kitchen-dining/serving-bowl-001.jpg"
+    },
+    {
+      "slug": "brushed-flatware-set",
+      "query": "flatware",
+      "assetId": "asset_128",
+      "libraryName": "Cutlery Set",
+      "productType": "Flatware",
+      "category": "Kitchen & Dining",
+      "subcategory": "Tableware",
+      "description": "Matching flatware — fork, knife and spoon — for a table setting.",
+      "visualDescription": "Cutlery Set. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones light grey, grey; portrait format.",
+      "tags": [
+        "kitchen",
+        "cutlery",
+        "flatware",
+        "dining",
+        "tableware"
+      ],
+      "materials": [
+        "metal"
+      ],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "metal",
+        "flatware",
+        "tableware"
+      ],
+      "image": "/products/brushed-flatware-set-1.jpg",
+      "sourcePath": "images/kitchen-dining/cutlery-set-001.jpg"
+    },
+    {
+      "slug": "porcelain-teapot",
+      "query": "teapot",
+      "assetId": "asset_140",
+      "libraryName": "Teapot",
+      "productType": "Teapot",
+      "category": "Kitchen & Dining",
+      "subcategory": "Coffee & Tea",
+      "description": "A teapot for steeping and pouring loose-leaf or bagged tea.",
+      "visualDescription": "Teapot. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones yellow, purple, orange; landscape format.",
+      "tags": [
+        "kitchen",
+        "tea",
+        "teapot",
+        "serving",
+        "ceramic"
+      ],
+      "materials": [
+        "ceramic"
+      ],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "minimal",
+        "rustic"
+      ],
+      "attributes": [
+        "ceramic",
+        "tea",
+        "serving"
+      ],
+      "image": "/products/porcelain-teapot-1.jpg",
+      "sourcePath": "images/kitchen-dining/teapot-001.jpg"
+    },
+    {
+      "slug": "oak-serving-tray",
+      "query": "serving tray",
+      "assetId": "asset_104",
+      "libraryName": "Decorative Tray",
+      "productType": "Serving Tray",
+      "category": "Home & Living",
+      "subcategory": "Decor",
+      "description": "A flat tray used to corral candles, glassware or small objects on a table or ottoman.",
+      "visualDescription": "Decorative Tray. Photographed against an in-context setting with surrounding detail; light overall, dominant tones orange, white, grey; landscape format.",
+      "tags": [
+        "home",
+        "tray",
+        "serving",
+        "decor",
+        "tabletop"
+      ],
+      "materials": [
+        "wood"
+      ],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "rustic"
+      ],
+      "attributes": [
+        "wood",
+        "tabletop",
+        "serving"
+      ],
+      "image": "/products/oak-serving-tray-1.jpg",
+      "sourcePath": "images/home-living/decorative-serving-tray-001.jpg"
+    },
+    {
+      "slug": "beeswax-pillar-candle",
+      "query": "candle",
+      "assetId": "asset_089",
+      "libraryName": "Scented Candle",
+      "productType": "Candle",
+      "category": "Gifts & General Lifestyle",
+      "subcategory": "Home Fragrance",
+      "description": "A poured candle in a vessel, used to scent a room.",
+      "visualDescription": "Scented Candle. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones charcoal, teal, grey; landscape format.",
+      "tags": [
+        "gifts",
+        "candle",
+        "fragrance",
+        "home",
+        "relax"
+      ],
+      "materials": [
+        "wax"
+      ],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "wax",
+        "jar",
+        "fragrance"
+      ],
+      "image": "/products/beeswax-pillar-candle-1.jpg",
+      "sourcePath": "images/gifts-lifestyle/scented-candle-002.jpg"
+    },
+    {
+      "slug": "walnut-chess-set",
+      "query": "chess set",
+      "assetId": "asset_092",
+      "libraryName": "Chess Set",
+      "productType": "Chess Set",
+      "category": "Gifts & General Lifestyle",
+      "subcategory": "Games",
+      "description": "A set of turned chess pieces, laid out as two opposing sides.",
+      "visualDescription": "Chess Set. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones grey, muted orange, white; landscape format.",
+      "tags": [
+        "gifts",
+        "game",
+        "board-game",
+        "chess",
+        "play"
+      ],
+      "materials": [],
+      "designTags": [
+        "dark",
+        "editorial",
+        "lifestyle",
+        "rustic"
+      ],
+      "attributes": [
+        "turned pieces",
+        "two colours",
+        "board game"
+      ],
+      "image": "/products/walnut-chess-set-1.jpg",
+      "sourcePath": "images/gifts-lifestyle/chess-set-001.jpg"
+    },
+    {
+      "slug": "cocktail-shaker-set",
+      "query": "shaker set",
+      "assetId": "asset_134",
+      "libraryName": "Salt & Pepper Shakers",
+      "productType": "Shaker Set",
+      "category": "Kitchen & Dining",
+      "subcategory": "Tableware",
+      "description": "A paired set of shakers for salt and pepper at the table.",
+      "visualDescription": "Salt & Pepper Shakers. Photographed against a plain, uncluttered background; bright overall, dominant tones white, light grey; landscape format.",
+      "tags": [
+        "kitchen",
+        "salt",
+        "pepper",
+        "tableware",
+        "dining"
+      ],
+      "materials": [],
+      "designTags": [
+        "minimal",
+        "neutral",
+        "studio"
+      ],
+      "attributes": [
+        "pair",
+        "tabletop",
+        "seasoning"
+      ],
+      "image": "/products/cocktail-shaker-set-1.jpg",
+      "sourcePath": "images/kitchen-dining/salt-pepper-shakers-001.jpg"
+    },
+    {
+      "slug": "linen-bound-notebook",
+      "query": "notebook",
+      "assetId": "asset_147",
+      "libraryName": "Hardcover Notebook",
+      "productType": "Notebook",
+      "category": "Office & Desk",
+      "subcategory": "Stationery",
+      "description": "A bound notebook for notes, journaling and planning.",
+      "visualDescription": "Hardcover Notebook. Photographed against an in-context setting with surrounding detail; light overall, dominant tones red, white, charcoal; landscape format.",
+      "tags": [
+        "office",
+        "notebook",
+        "journal",
+        "stationery",
+        "writing"
+      ],
+      "materials": [
+        "paper"
+      ],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "studio"
+      ],
+      "attributes": [
+        "bound",
+        "paper",
+        "writing"
+      ],
+      "image": "/products/linen-bound-notebook-1.jpg",
+      "sourcePath": "images/office-desk/hardcover-notebook-002.jpg"
+    },
+    {
+      "slug": "brass-desk-pen",
+      "query": "pen",
+      "assetId": "asset_150",
+      "libraryName": "Pen Holder",
+      "productType": "Pen Cup",
+      "category": "Office & Desk",
+      "subcategory": "Desk Accessories",
+      "description": "A cup that stands pens and pencils upright on a desk.",
+      "visualDescription": "Pen Holder. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones white, pink, muted green; landscape format.",
+      "tags": [
+        "office",
+        "pen",
+        "holder",
+        "desk",
+        "stationery"
+      ],
+      "materials": [],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "studio"
+      ],
+      "attributes": [
+        "cup",
+        "desktop",
+        "stationery"
+      ],
+      "image": "/products/brass-desk-pen-1.jpg",
+      "sourcePath": "images/office-desk/pen-holder-001.jpg"
+    },
+    {
+      "slug": "cloth-weekly-planner",
+      "query": "planner",
+      "assetId": "asset_154",
+      "libraryName": "Weekly Planner",
+      "productType": "Planner",
+      "category": "Office & Desk",
+      "subcategory": "Stationery",
+      "description": "A dated planner for laying out a week of work and appointments.",
+      "visualDescription": "Weekly Planner. Photographed against an in-context setting with surrounding detail; light overall, dominant tones white, light grey, orange; square format.",
+      "tags": [
+        "office",
+        "planner",
+        "diary",
+        "stationery",
+        "productivity"
+      ],
+      "materials": [
+        "paper"
+      ],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "minimal",
+        "neutral"
+      ],
+      "attributes": [
+        "dated pages",
+        "planning",
+        "paper"
+      ],
+      "image": "/products/cloth-weekly-planner-1.jpg",
+      "sourcePath": "images/office-desk/weekly-planner-001.jpg"
+    },
+    {
+      "slug": "aluminum-laptop-stand",
+      "query": "laptop stand",
+      "assetId": "asset_148",
+      "libraryName": "Laptop Stand",
+      "productType": "Laptop Stand",
+      "category": "Office & Desk",
+      "subcategory": "Desk Accessories",
+      "description": "A stand that raises a laptop to a more comfortable viewing height.",
+      "visualDescription": "Laptop Stand. Photographed against an in-context setting with surrounding detail; light overall, dominant tones yellow, light grey; landscape format.",
+      "tags": [
+        "office",
+        "laptop",
+        "stand",
+        "desk",
+        "ergonomics"
+      ],
+      "materials": [],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "modern",
+        "studio"
+      ],
+      "attributes": [
+        "riser",
+        "ergonomic",
+        "desk"
+      ],
+      "image": "/products/aluminum-laptop-stand-1.jpg",
+      "sourcePath": "images/office-desk/laptop-stand-001.jpg"
+    },
+    {
+      "slug": "canvas-weekender-bag",
+      "query": "weekender bag",
+      "assetId": "asset_183",
+      "libraryName": "Weekender Duffel Bag",
+      "productType": "Weekender Bag",
+      "category": "Travel & Bags",
+      "subcategory": "Travel Bags",
+      "description": "A soft duffel-style holdall sized for short trips and overnight stays.",
+      "visualDescription": "Weekender Duffel Bag. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones orange, muted orange; landscape format.",
+      "tags": [
+        "travel",
+        "bag",
+        "weekend",
+        "carry-on",
+        "duffel"
+      ],
+      "materials": [],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "neutral",
+        "premium",
+        "rustic"
+      ],
+      "attributes": [
+        "duffel",
+        "travel",
+        "weekender",
+        "handles"
+      ],
+      "image": "/products/canvas-weekender-bag-1.jpg",
+      "sourcePath": "images/travel-bags/weekender-duffel-bag-001.jpg"
+    },
+    {
+      "slug": "leather-document-cover",
+      "query": "document cover",
+      "assetId": "asset_194",
+      "libraryName": "Leather Document Cover",
+      "productType": "Document Cover",
+      "category": "Travel & Bags",
+      "subcategory": "Travel Accessories",
+      "description": "A slim leather cover sized for a passport, pocket notebook or travel documents.",
+      "visualDescription": "Leather Document Cover. Photographed against a plain, uncluttered background; bright overall, dominant tones light grey, white, muted orange; landscape format.",
+      "tags": [
+        "travel",
+        "documents",
+        "leather",
+        "passport",
+        "accessories"
+      ],
+      "materials": [
+        "leather"
+      ],
+      "designTags": [
+        "minimal",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "leather",
+        "slim",
+        "documents"
+      ],
+      "image": "/products/leather-document-cover-1.jpg",
+      "sourcePath": "images/travel-bags/leather-document-cover-001.jpg"
+    },
+    {
+      "slug": "brass-luggage-tag",
+      "query": "luggage tag",
+      "assetId": "asset_191",
+      "libraryName": "Luggage Tag",
+      "productType": "Luggage Tag",
+      "category": "Travel & Bags",
+      "subcategory": "Travel Accessories",
+      "description": "A tag that attaches to a bag handle to identify luggage.",
+      "visualDescription": "Luggage Tag. Photographed against an in-context setting with surrounding detail; dark overall, dominant tones black, orange, yellow; landscape format.",
+      "tags": [
+        "travel",
+        "luggage",
+        "tag",
+        "suitcase",
+        "accessories"
+      ],
+      "materials": [
+        "leather"
+      ],
+      "designTags": [
+        "dark",
+        "lifestyle",
+        "minimal",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "leather",
+        "identification",
+        "travel"
+      ],
+      "image": "/products/brass-luggage-tag-1.jpg",
+      "sourcePath": "images/travel-bags/luggage-tag-001.jpg"
+    },
+    {
+      "slug": "insulated-travel-tumbler",
+      "query": "travel tumbler",
+      "assetId": "asset_132",
+      "libraryName": "Insulated Travel Tumbler",
+      "productType": "Travel Tumbler",
+      "category": "Kitchen & Dining",
+      "subcategory": "Drinkware",
+      "description": "A lidded travel tumbler for taking coffee or tea out of the house.",
+      "visualDescription": "Insulated Travel Tumbler. Photographed against a plain, uncluttered background; light overall, dominant tones orange, yellow; portrait format.",
+      "tags": [
+        "kitchen",
+        "tumbler",
+        "coffee",
+        "travel",
+        "drinkware"
+      ],
+      "materials": [],
+      "designTags": [
+        "minimal",
+        "modern",
+        "studio"
+      ],
+      "attributes": [
+        "insulated",
+        "travel",
+        "drinkware"
+      ],
+      "image": "/products/insulated-travel-tumbler-1.jpg",
+      "sourcePath": "images/kitchen-dining/insulated-travel-tumbler-001.jpg"
+    },
+    {
+      "slug": "merino-crew-sweater",
+      "query": "sweater",
+      "assetId": "asset_037",
+      "libraryName": "Knit Sweater",
+      "productType": "Sweater",
+      "category": "Apparel",
+      "subcategory": "Knitwear",
+      "description": "A knitted pullover sweater for cooler weather.",
+      "visualDescription": "Knit Sweater. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones muted orange, red, muted red; landscape format.",
+      "tags": [
+        "apparel",
+        "sweater",
+        "knitwear",
+        "winter",
+        "cozy"
+      ],
+      "materials": [
+        "knit",
+        "wool"
+      ],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "neutral",
+        "rustic"
+      ],
+      "attributes": [
+        "knit",
+        "wool",
+        "warm"
+      ],
+      "image": "/products/merino-crew-sweater-1.jpg",
+      "sourcePath": "images/apparel/knit-sweater-002.jpg"
+    },
+    {
+      "slug": "wool-watch-cap",
+      "query": "beanie",
+      "assetId": "asset_035",
+      "libraryName": "Knit Beanie",
+      "productType": "Beanie",
+      "category": "Apparel",
+      "subcategory": "Headwear",
+      "description": "A knitted beanie that pulls down over the ears in cold weather.",
+      "visualDescription": "Knit Beanie. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones charcoal, light grey, grey; landscape format.",
+      "tags": [
+        "apparel",
+        "beanie",
+        "hat",
+        "winter",
+        "knitwear"
+      ],
+      "materials": [
+        "knit"
+      ],
+      "designTags": [
+        "dark",
+        "lifestyle",
+        "neutral",
+        "rustic"
+      ],
+      "attributes": [
+        "knit",
+        "winter",
+        "headwear"
+      ],
+      "image": "/products/wool-watch-cap-1.jpg",
+      "sourcePath": "images/apparel/knit-beanie-001.jpg"
+    },
+    {
+      "slug": "merino-wrap-scarf",
+      "query": "scarf",
+      "assetId": "asset_019",
+      "libraryName": "Wool Scarf",
+      "productType": "Scarf",
+      "category": "Accessories",
+      "subcategory": "Cold Weather",
+      "description": "A knitted scarf worn wrapped around the neck in cold weather.",
+      "visualDescription": "Wool Scarf. Photographed against an in-context setting with surrounding detail; light overall, dominant tones muted purple, yellow, charcoal; landscape format.",
+      "tags": [
+        "accessories",
+        "scarf",
+        "winter",
+        "knitwear",
+        "warm"
+      ],
+      "materials": [
+        "knit",
+        "wool"
+      ],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "neutral",
+        "rustic"
+      ],
+      "attributes": [
+        "wool",
+        "knit",
+        "winter"
+      ],
+      "image": "/products/merino-wrap-scarf-1.jpg",
+      "sourcePath": "images/accessories/wool-scarf-001.jpg"
+    },
+    {
+      "slug": "field-overshirt",
+      "query": "overshirt",
+      "assetId": "asset_024",
+      "libraryName": "Casual Overshirt",
+      "productType": "Overshirt",
+      "category": "Apparel",
+      "subcategory": "Tops",
+      "description": "A shirt-cut overlayer worn open or buttoned over a tee.",
+      "visualDescription": "Casual Overshirt. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones white, green; portrait format.",
+      "tags": [
+        "apparel",
+        "shirt",
+        "overshirt",
+        "casual",
+        "layer"
+      ],
+      "materials": [
+        "cotton"
+      ],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "minimal",
+        "neutral"
+      ],
+      "attributes": [
+        "cotton",
+        "layer",
+        "casual"
+      ],
+      "image": "/products/field-overshirt-1.jpg",
+      "sourcePath": "images/apparel/casual-overshirt-001.jpg"
+    },
+    {
+      "slug": "saddle-leather-belt",
+      "query": "belt",
+      "assetId": "asset_009",
+      "libraryName": "Leather Belt",
+      "productType": "Belt",
+      "category": "Accessories",
+      "subcategory": "Belts",
+      "description": "A leather belt with a metal buckle.",
+      "visualDescription": "Leather Belt. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones orange, blue, muted orange; landscape format.",
+      "tags": [
+        "accessories",
+        "belt",
+        "leather",
+        "wardrobe",
+        "basics"
+      ],
+      "materials": [
+        "leather"
+      ],
+      "designTags": [
+        "dark",
+        "lifestyle",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "leather",
+        "buckle",
+        "waist"
+      ],
+      "image": "/products/saddle-leather-belt-1.jpg",
+      "sourcePath": "images/accessories/leather-belt-001.jpg"
+    },
+    {
+      "slug": "analog-wristwatch",
+      "query": "watch",
+      "assetId": "asset_021",
+      "libraryName": "Wristwatch",
+      "productType": "Watch",
+      "category": "Accessories",
+      "subcategory": "Watches",
+      "description": "An analog wristwatch with a strap and a round dial.",
+      "visualDescription": "Wristwatch. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones charcoal, blue, grey; landscape format.",
+      "tags": [
+        "accessories",
+        "watch",
+        "timepiece",
+        "edc",
+        "gift"
+      ],
+      "materials": [],
+      "designTags": [
+        "dark",
+        "lifestyle",
+        "minimal",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "analog dial",
+        "strap",
+        "timepiece"
+      ],
+      "image": "/products/analog-wristwatch-1.jpg",
+      "sourcePath": "images/accessories/wristwatch-002.jpg"
+    },
+    {
+      "slug": "compact-rain-umbrella",
+      "query": "umbrella",
+      "assetId": "asset_018",
+      "libraryName": "Umbrella",
+      "productType": "Umbrella",
+      "category": "Accessories",
+      "subcategory": "Rain",
+      "description": "A handled umbrella for rainy-day use.",
+      "visualDescription": "Umbrella. Photographed against an in-context setting with surrounding detail; dark overall, dominant tones blue, orange; landscape format.",
+      "tags": [
+        "accessories",
+        "umbrella",
+        "rain",
+        "weather",
+        "everyday"
+      ],
+      "materials": [],
+      "designTags": [
+        "dark",
+        "lifestyle",
+        "modern"
+      ],
+      "attributes": [
+        "canopy",
+        "handle",
+        "rain"
+      ],
+      "image": "/products/compact-rain-umbrella-1.jpg",
+      "sourcePath": "images/accessories/umbrella-001.jpg"
+    },
+    {
+      "slug": "olive-oil-soap-bar",
+      "query": "soap bar",
+      "assetId": "asset_090",
+      "libraryName": "Soap Bar Set",
+      "productType": "Soap Bar",
+      "category": "Gifts & General Lifestyle",
+      "subcategory": "Bath & Body",
+      "description": "Bars of soap presented as a bath and body gift set.",
+      "visualDescription": "Soap Bar Set. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones muted yellow, white, yellow; landscape format.",
+      "tags": [
+        "gifts",
+        "soap",
+        "bath",
+        "body",
+        "natural"
+      ],
+      "materials": [],
+      "designTags": [
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "rustic",
+        "studio"
+      ],
+      "attributes": [
+        "bar",
+        "handmade",
+        "bath"
+      ],
+      "image": "/products/olive-oil-soap-bar-1.jpg",
+      "sourcePath": "images/gifts-lifestyle/soap-bar-set-001.jpg"
+    },
+    {
+      "slug": "travel-grooming-set",
+      "query": "grooming set",
+      "assetId": "asset_082",
+      "libraryName": "Grooming Kit",
+      "productType": "Grooming Set",
+      "category": "Gifts & General Lifestyle",
+      "subcategory": "Grooming",
+      "description": "A set of grooming tools packaged together as a kit.",
+      "visualDescription": "Grooming Kit. Photographed against a plain, uncluttered background; bright overall, dominant tones light grey, white, grey; landscape format.",
+      "tags": [
+        "gifts",
+        "grooming",
+        "set",
+        "bathroom",
+        "men"
+      ],
+      "materials": [],
+      "designTags": [
+        "dark",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "set",
+        "grooming",
+        "bathroom"
+      ],
+      "image": "/products/travel-grooming-set-1.jpg",
+      "sourcePath": "images/gifts-lifestyle/grooming-kit-001.jpg"
+    },
+    {
+      "slug": "botanical-eau-de-parfum",
+      "query": "perfume",
+      "assetId": "asset_084",
+      "libraryName": "Perfume Bottle",
+      "productType": "Perfume",
+      "category": "Gifts & General Lifestyle",
+      "subcategory": "Fragrance",
+      "description": "A glass fragrance bottle for a dressing table or gift set.",
+      "visualDescription": "Perfume Bottle. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones orange, muted yellow, yellow; landscape format.",
+      "tags": [
+        "gifts",
+        "perfume",
+        "fragrance",
+        "beauty",
+        "luxury"
+      ],
+      "materials": [
+        "glass"
+      ],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "minimal",
+        "premium",
+        "studio"
+      ],
+      "attributes": [
+        "glass bottle",
+        "fragrance",
+        "vanity"
+      ],
+      "image": "/products/botanical-eau-de-parfum-1.jpg",
+      "sourcePath": "images/gifts-lifestyle/perfume-bottle-001.jpg"
+    },
+    {
+      "slug": "patio-lantern",
+      "query": "lantern",
+      "assetId": "asset_162",
+      "libraryName": "Camping Lantern",
+      "productType": "Lantern",
+      "category": "Outdoor",
+      "subcategory": "Camping",
+      "description": "A portable lantern used to light a tent, campsite or porch.",
+      "visualDescription": "Camping Lantern. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones light grey, red, grey; landscape format.",
+      "tags": [
+        "outdoor",
+        "camping",
+        "lantern",
+        "light",
+        "adventure"
+      ],
+      "materials": [],
+      "designTags": [
+        "dark",
+        "lifestyle",
+        "outdoor",
+        "rustic"
+      ],
+      "attributes": [
+        "portable",
+        "lighting",
+        "camping"
+      ],
+      "image": "/products/patio-lantern-1.jpg",
+      "sourcePath": "images/outdoor/camping-lantern-002.jpg"
+    },
+    {
+      "slug": "weekend-picnic-blanket",
+      "query": "picnic blanket",
+      "assetId": "asset_175",
+      "libraryName": "Outdoor Picnic Blanket",
+      "productType": "Picnic Blanket",
+      "category": "Outdoor",
+      "subcategory": "Picnic",
+      "description": "A blanket spread on grass or sand for picnics and outdoor lounging.",
+      "visualDescription": "Outdoor Picnic Blanket. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones muted orange, grey, yellow; landscape format.",
+      "tags": [
+        "outdoor",
+        "picnic",
+        "blanket",
+        "park",
+        "summer"
+      ],
+      "materials": [],
+      "designTags": [
+        "coastal",
+        "lifestyle",
+        "rustic"
+      ],
+      "attributes": [
+        "textile",
+        "picnic",
+        "outdoor"
+      ],
+      "image": "/products/weekend-picnic-blanket-1.jpg",
+      "sourcePath": "images/outdoor/picnic-blanket-001.jpg"
+    },
+    {
+      "slug": "garden-hammock",
+      "query": "hammock",
+      "assetId": "asset_160",
+      "libraryName": "Camping Hammock",
+      "productType": "Hammock",
+      "category": "Outdoor",
+      "subcategory": "Camping",
+      "description": "A fabric hammock strung between trees or posts for resting outdoors.",
+      "visualDescription": "Camping Hammock. Photographed against an in-context setting with surrounding detail; light overall, dominant tones grey, teal, yellow; landscape format.",
+      "tags": [
+        "outdoor",
+        "hammock",
+        "camping",
+        "relax",
+        "travel"
+      ],
+      "materials": [],
+      "designTags": [
+        "coastal",
+        "lifestyle",
+        "outdoor"
+      ],
+      "attributes": [
+        "fabric",
+        "hanging",
+        "relaxation"
+      ],
+      "image": "/products/garden-hammock-1.jpg",
+      "sourcePath": "images/outdoor/camping-hammock-002.jpg"
+    },
+    {
+      "slug": "insulated-field-bottle",
+      "query": "insulated bottle",
+      "assetId": "asset_173",
+      "libraryName": "Insulated Outdoor Bottle",
+      "productType": "Insulated Bottle",
+      "category": "Outdoor",
+      "subcategory": "Outdoor Gear",
+      "description": "An insulated bottle that keeps drinks hot or cold on hikes and day trips.",
+      "visualDescription": "Insulated Outdoor Bottle. Photographed against an in-context setting with surrounding detail; light overall, dominant tones black, grey, white; portrait format.",
+      "tags": [
+        "outdoor",
+        "bottle",
+        "water",
+        "hydration",
+        "hiking",
+        "gear",
+        "flask"
+      ],
+      "materials": [],
+      "designTags": [
+        "lifestyle",
+        "modern",
+        "outdoor",
+        "studio"
+      ],
+      "attributes": [
+        "insulated",
+        "reusable",
+        "outdoor"
+      ],
+      "image": "/products/insulated-field-bottle-1.jpg",
+      "sourcePath": "images/outdoor/insulated-outdoor-bottle-001.jpg"
+    },
+    {
+      "slug": "cork-yoga-block",
+      "query": "yoga block",
+      "assetId": "asset_075",
+      "libraryName": "Yoga Block",
+      "productType": "Yoga Block",
+      "category": "Fitness & Wellness",
+      "subcategory": "Yoga",
+      "description": "A firm block used as a prop to support yoga poses.",
+      "visualDescription": "Yoga Block. Photographed against a plain, uncluttered background; bright overall, dominant tones white, purple; landscape format.",
+      "tags": [
+        "fitness",
+        "yoga",
+        "block",
+        "prop",
+        "wellness"
+      ],
+      "materials": [],
+      "designTags": [
+        "minimal",
+        "neutral",
+        "studio"
+      ],
+      "attributes": [
+        "prop",
+        "support",
+        "yoga"
+      ],
+      "image": "/products/cork-yoga-block-1.jpg",
+      "sourcePath": "images/fitness-wellness/yoga-block-001.jpg"
+    },
+    {
+      "slug": "curated-gift-box",
+      "query": "gift box",
+      "assetId": "asset_080",
+      "libraryName": "Gift Box",
+      "productType": "Gift Box",
+      "category": "Gifts & General Lifestyle",
+      "subcategory": "Gifting",
+      "description": "A wrapped gift box finished with ribbon, for gifting and seasonal sets.",
+      "visualDescription": "Gift Box. Photographed against an in-context setting with surrounding detail; dark overall, dominant tones charcoal, grey, black; landscape format.",
+      "tags": [
+        "gifts",
+        "gift",
+        "box",
+        "present",
+        "celebration"
+      ],
+      "materials": [],
+      "designTags": [
+        "dark",
+        "editorial",
+        "lifestyle",
+        "minimal",
+        "neutral",
+        "premium"
+      ],
+      "attributes": [
+        "wrapped",
+        "ribbon",
+        "gifting"
+      ],
+      "image": "/products/curated-gift-box-1.jpg",
+      "sourcePath": "images/gifts-lifestyle/gift-box-001.jpg"
+    },
+    {
+      "slug": "porcelain-tea-set",
+      "query": "tea set",
+      "assetId": "asset_091",
+      "libraryName": "Tea Gift Set",
+      "productType": "Tea Set",
+      "category": "Gifts & General Lifestyle",
+      "subcategory": "Coffee & Tea",
+      "description": "Loose-leaf tea presented with serving pieces as a gift set.",
+      "visualDescription": "Tea Gift Set. Photographed against a plain, uncluttered background; bright overall, dominant tones white, muted purple, muted yellow; landscape format.",
+      "tags": [
+        "gifts",
+        "tea",
+        "set",
+        "relax",
+        "morning"
+      ],
+      "materials": [],
+      "designTags": [
+        "editorial",
+        "neutral",
+        "rustic",
+        "studio"
+      ],
+      "attributes": [
+        "loose leaf",
+        "tin",
+        "brewing"
+      ],
+      "image": "/products/porcelain-tea-set-1.jpg",
+      "sourcePath": "images/gifts-lifestyle/tea-gift-set-001.jpg"
+    },
+    {
+      "slug": "analog-alarm-clock",
+      "query": "alarm clock",
+      "assetId": "asset_048",
+      "libraryName": "Bedside Alarm Clock",
+      "productType": "Alarm Clock",
+      "category": "Electronics & Tech",
+      "subcategory": "Home Tech",
+      "description": "A twin-bell bedside alarm clock with an analog dial.",
+      "visualDescription": "Bedside Alarm Clock. Photographed against an in-context setting with surrounding detail; bright overall, dominant tones white, green, muted green; landscape format.",
+      "tags": [
+        "electronics",
+        "clock",
+        "alarm",
+        "bedside",
+        "tech"
+      ],
+      "materials": [],
+      "designTags": [
+        "dark",
+        "lifestyle",
+        "minimal",
+        "modern"
+      ],
+      "attributes": [
+        "twin bell",
+        "bedside",
+        "analog dial"
+      ],
+      "image": "/products/analog-alarm-clock-1.jpg",
+      "sourcePath": "images/electronics/bedside-alarm-clock-001.jpg"
+    },
+    {
+      "slug": "espresso-cup-pair",
+      "query": "espresso cup",
+      "assetId": "asset_129",
+      "libraryName": "Espresso Cup",
+      "productType": "Espresso Cup",
+      "category": "Kitchen & Dining",
+      "subcategory": "Drinkware",
+      "description": "A small cup and saucer for serving espresso.",
+      "visualDescription": "Espresso Cup. Photographed against an in-context setting with surrounding detail; mid-toned overall, dominant tones orange, light grey; landscape format.",
+      "tags": [
+        "kitchen",
+        "espresso",
+        "cup",
+        "coffee",
+        "drinkware"
+      ],
+      "materials": [],
+      "designTags": [
+        "editorial",
+        "lifestyle",
+        "minimal",
+        "studio"
+      ],
+      "attributes": [
+        "small",
+        "saucer",
+        "coffee"
+      ],
+      "image": "/products/espresso-cup-pair-1.jpg",
+      "sourcePath": "images/kitchen-dining/espresso-cup-001.jpg"
+    }
+  ],
+  "failures": []
+}

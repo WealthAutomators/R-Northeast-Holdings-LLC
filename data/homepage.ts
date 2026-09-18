@@ -1,20 +1,70 @@
-import {
-  Feature,
-  HeroSlide,
-  PromoBanner,
-} from "@/types";
+import { Feature, HeroSlide, PromoBanner } from "@/types";
+
+export const utilityBarMessage =
+  "Complimentary shipping on orders over $75 · Thoughtfully packed from W Warwick, PA";
 
 export const heroSlides: HeroSlide[] = [
   {
     id: "1",
     image: "/hero/hero-1.jpg",
-    headline: "Everything Your Home Needs, All in One Place.",
+    headline: "Made for Rooms Worth Living In",
     description:
-      "Shop electronics, home essentials, toys, beauty products, kitchen accessories and more at prices you'll love.",
-    ctaText: "Shop Collection",
+      "A considered edit of modern everyday goods — useful, well-made, and chosen for the way life actually unfolds at home.",
+    ctaText: "Shop the Edit",
     ctaLink: "/shop",
-    secondaryCtaText: "Today's Deals",
-    secondaryCtaLink: "/shop?sale=true",
+    secondaryCtaText: "Explore Home",
+    secondaryCtaLink: "/categories/home",
+  },
+];
+
+export const brandIntroduction = {
+  eyebrow: "R Northeast Holdings LLC",
+  title: "A quieter kind of retail.",
+  body: "We select objects that earn their place: stoneware for the table, cotton for the bed, leather for the pocket, and tools that make ordinary days feel more deliberate. No noise. No excess. Just goods with a point of view.",
+};
+
+export const northeastCollections = [
+  {
+    slug: "home",
+    name: "At Home",
+    description: "Lighting, textiles, and objects for lived-in rooms.",
+    image: "/lifestyle/collection-at-home.jpg",
+    href: "/categories/home",
+  },
+  {
+    slug: "kitchen-dining",
+    name: "Gather",
+    description: "Tableware and serving pieces for unhurried meals.",
+    image: "/lifestyle/collection-gather.jpg",
+    href: "/categories/kitchen-dining",
+  },
+  {
+    slug: "everyday",
+    name: "Everyday",
+    description: "Desk tools and daily objects with lasting utility.",
+    image: "/lifestyle/collection-everyday.jpg",
+    href: "/categories/everyday",
+  },
+  {
+    slug: "travel",
+    name: "Away",
+    description: "Carry pieces for weekends and well-planned trips.",
+    image: "/lifestyle/collection-away.jpg",
+    href: "/categories/travel",
+  },
+  {
+    slug: "outdoor",
+    name: "Outdoor",
+    description: "Patio living and day-trip essentials, kept refined.",
+    image: "/lifestyle/collection-outdoor.jpg",
+    href: "/categories/outdoor",
+  },
+  {
+    slug: "personal",
+    name: "Personal",
+    description: "Apparel, grooming, and accessories for daily life.",
+    image: "/lifestyle/collection-personal.jpg",
+    href: "/categories/personal",
   },
 ];
 
@@ -22,8 +72,8 @@ export const features: Feature[] = [
   {
     id: "1",
     icon: "truck",
-    title: "Fast Shipping",
-    description: "Free shipping on orders over $75. Delivered in 3–5 business days.",
+    title: "Considered Shipping",
+    description: "Free shipping on orders over $75. Packed with care, delivered in 3–5 business days.",
   },
   {
     id: "2",
@@ -34,110 +84,173 @@ export const features: Feature[] = [
   {
     id: "3",
     icon: "rotate",
-    title: "Easy Returns",
-    description: "Hassle-free 30-day returns on most items. We make it simple.",
+    title: "Thirty-Day Returns",
+    description: "If a piece isn't right, send it back unused within 30 days.",
   },
   {
     id: "4",
     icon: "headphones",
-    title: "Customer Support",
-    description: "Our friendly team is available Mon–Fri to help with orders and questions.",
+    title: "Thoughtful Support",
+    description: "Our team is available Monday through Friday to help with orders and questions.",
   },
   {
     id: "5",
     icon: "star",
-    title: "Trusted Quality",
-    description: "Every product is carefully selected for quality, value, and reliability.",
+    title: "Edited Quality",
+    description: "Every product is selected for material, utility, and how it lives in a real home.",
   },
 ];
 
 export const dealsEndTime = new Date(Date.now() + 1000 * 60 * 60 * 18).toISOString();
 
 export const homepageDealsSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
-  "air-fryer",
-  "dog-bed",
   "bath-towel-set",
-  "sunglasses-classic",
+  "hearth-throw-blanket",
+  "linen-bedding-set",
+  "canvas-weekender-bag",
+  "everyday-ceramic-mug",
+  "saddle-leather-belt",
 ] as const;
 
 export const homepageBestsellerSlugs = [
-  "wireless-earbuds",
-  "bluetooth-speaker",
+  "linen-bedding-set",
+  "canvas-weekender-bag",
+  "standing-desk-lamp",
+  "everyday-ceramic-mug",
+  "leather-wallet",
   "bath-towel-set",
   "yoga-mat",
-  "kids-learning-tablet",
-  "coffee-grinder",
-  "dog-bed",
-  "electric-kettle",
+  "curated-gift-box",
 ] as const;
 
 export const homepageFeaturedSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
-  "bath-towel-set",
-  "kids-learning-tablet",
-  "standing-desk-lamp",
-  "air-fryer",
-  "yoga-mat",
-  "dog-bed",
-  "coffee-grinder",
-  "bluetooth-speaker",
+  "tripod-floor-lamp",
+  "linen-bedding-set",
+  "hammered-copper-kettle",
+  "canvas-weekender-bag",
+  "celadon-studio-vase",
+  "resin-fountain-pen",
+  "merino-crew-sweater",
+  "walnut-chess-set",
 ] as const;
 
 export const homepageNewArrivalSlugs = [
-  "stem-robot-kit",
-  "vitamin-c-serum-set",
-  "baby-monitor",
-  "foam-roller",
+  "tripod-floor-lamp",
+  "linen-bound-notebook",
+  "glass-reed-diffuser",
+  "celadon-studio-vase",
+  "heritage-coffee-mill",
+  "analog-wristwatch",
 ] as const;
+
+export const northeastEdit = {
+  eyebrow: "The Northeast Edit",
+  title: "Pieces that hold a season.",
+  body: "A knit throw for late light, stoneware for the table, a weekender by the door. This is the assortment we return to — useful, warm, and unshowy.",
+  image: "/lifestyle/northeast-edit.jpg",
+  ctaText: "Shop the Edit",
+  ctaLink: "/shop",
+  productSlugs: ["hearth-throw-blanket", "celadon-studio-vase", "everyday-ceramic-mug"] as const,
+};
+
+export const homeGather = {
+  eyebrow: "Home + Gather",
+  title: "The table, set with intention.",
+  body: "Kitchen tools and serving pieces chosen for weeknights and longer dinners alike — copper, stoneware, linen, and wood.",
+  image: "/lifestyle/home-gather.jpg",
+  href: "/categories/kitchen-dining",
+  productSlugs: [
+    "hammered-copper-kettle",
+    "stem-wine-glasses",
+    "walnut-cutting-board",
+    "porcelain-teapot",
+    "oak-serving-tray",
+    "heritage-salt-peppers",
+  ] as const,
+};
+
+export const everydayWork = {
+  eyebrow: "Everyday + Work",
+  title: "A desk that stays calm.",
+  body: "Planners, pens, and lighting for work that happens at home — without looking like an office catalog.",
+  image: "/lifestyle/everyday-work.jpg",
+  href: "/categories/everyday",
+  productSlugs: [
+    "standing-desk-lamp",
+    "linen-bound-notebook",
+    "resin-fountain-pen",
+    "cloth-weekly-planner",
+    "aluminum-laptop-stand",
+    "analog-alarm-clock",
+  ] as const,
+};
+
+export const outdoorWeekend = {
+  eyebrow: "Outdoor + Weekend",
+  title: "Leave the house well equipped.",
+  body: "A bottle, a weekender, a tumbler for the drive. Outdoor living here means patios, day trips, and easy carry — not a gear closet.",
+  image: "/lifestyle/outdoor-weekend.jpg",
+  href: "/categories/outdoor",
+  productSlugs: [
+    "canvas-weekender-bag",
+    "insulated-field-bottle",
+    "insulated-travel-tumbler",
+    "brass-luggage-tag",
+  ] as const,
+};
+
+export const seasonalEditorial = {
+  eyebrow: "A longer season",
+  title: "Light that changes. Rooms that don't need to.",
+  body: "Warm ivory, forest, and clay — a palette that holds winter evenings and summer mornings without asking the house to start over.",
+  image: "/lifestyle/seasonal.jpg",
+  ctaText: "Browse Home",
+  ctaLink: "/categories/home",
+};
 
 export const promotionalBanner: PromoBanner = {
   id: "1",
-  title: "Upgrade Your Everyday Living",
-  description:
-    "Discover premium products for every room in your home, from smart electronics to comfortable essentials, all in one place.",
-  buttonText: "Shop Deals",
-  buttonLink: "/shop?sale=true",
-  image: "/banners/featured.jpg",
+  title: "A quieter way to shop.",
+  description: "Explore the full edit — home, table, travel, and personal goods selected to last.",
+  buttonText: "Shop All",
+  buttonLink: "/shop",
+  image: "/banners/promo-1.jpg",
 };
 
 export const aboutSection = {
-  title: "Shopping Made Easy.",
+  title: "Selected, not accumulated.",
   description:
-    "AAM Partners LLC brings together quality products across multiple categories, helping families find everything they need in one trusted online marketplace. We focus on affordability, reliability, and a smooth shopping experience from browsing to checkout.",
+    "R Northeast Holdings LLC is a contemporary lifestyle shop based in W Warwick, Pennsylvania. We look for objects with honest materials, practical beauty, and a sense of ease — the kind of goods that belong in a well-lived house.",
   checklist: [
-    "Wide selection across 12+ categories",
-    "Competitive prices on everyday essentials",
-    "Fast, reliable shipping nationwide",
-    "Dedicated customer support team",
+    "Edited assortment across home, table, work, and travel",
+    "Materials chosen for daily use, not display cases",
+    "Packed with care from W Warwick, PA",
+    "A support team that answers like a shop, not a call center",
   ],
-  buttonText: "Learn More About Us",
+  buttonText: "Our Story",
   buttonLink: "/about",
   image: "/banners/about.jpg",
 };
 
 export const featuredCollection = {
-  title: "Featured Products",
-  description:
-    "Hand-picked favorites across electronics, home, beauty, and more — everything you need in one marketplace.",
+  title: "Featured Collection",
+  description: "A cross-section of the shop: lighting, table, travel, and personal pieces with presence.",
   bannerImage: "/banners/featured.jpg",
-  categorySlug: "electronics",
+  categorySlug: "home",
 };
 
 export const bestSellerTabs = [
   { label: "All", slug: "all" },
-  { label: "Electronics", slug: "electronics" },
-  { label: "Home & Kitchen", slug: "home-kitchen" },
-  { label: "Beauty", slug: "beauty" },
-  { label: "Sports", slug: "sports-outdoors" },
+  { label: "Home", slug: "home" },
+  { label: "Kitchen", slug: "kitchen-dining" },
+  { label: "Personal", slug: "personal" },
+  { label: "Travel", slug: "travel" },
 ];
 
 export const newsletter = {
-  title: "Get Exclusive Deals Before Everyone Else",
-  description: "Subscribe for discounts, new arrivals, and weekly offers.",
-  placeholder: "Enter your email address",
+  title: "The seasonal note",
+  description: "New arrivals, considered edits, and the occasional offering — no clutter in your inbox.",
+  placeholder: "Your email address",
   buttonText: "Subscribe",
 };
 

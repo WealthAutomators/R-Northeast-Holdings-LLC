@@ -6,6 +6,7 @@ import { ShoppingBag } from "lucide-react";
 import { Product } from "@/types";
 import { formatPrice, calculateDiscount } from "@/lib/format";
 import { useCart } from "@/context/CartContext";
+import { useCartUI } from "@/context/CartUIContext";
 import {
   Dialog,
   DialogContent,
@@ -27,11 +28,13 @@ interface QuickViewModalProps {
 export function QuickViewModal({ product, open, onOpenChange }: QuickViewModalProps) {
   const [quantity, setQuantity] = useState(1);
   const { addToCart } = useCart();
+  const { openCart } = useCartUI();
   const hasDiscount = product.salePrice && product.salePrice < product.price;
 
   const handleAddToCart = () => {
     addToCart(product, quantity);
     onOpenChange(false);
+    openCart();
     setQuantity(1);
   };
 

@@ -7,6 +7,7 @@ import { Heart, ShoppingBag, Truck, RotateCcw, Check } from "lucide-react";
 import { Product } from "@/types";
 import { formatPrice, calculateDiscount } from "@/lib/format";
 import { useCart } from "@/context/CartContext";
+import { useCartUI } from "@/context/CartUIContext";
 import { useWishlist } from "@/context/WishlistContext";
 import { useRecentlyViewed } from "@/context/RecentlyViewedContext";
 import { ProductGallery } from "@/components/product/product-gallery";
@@ -28,6 +29,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
   const [quantity, setQuantity] = useState(1);
   const [addedToCart, setAddedToCart] = useState(false);
   const { addToCart } = useCart();
+  const { openCart } = useCartUI();
   const { toggleWishlist, isInWishlist } = useWishlist();
   const { recentlyViewed, addRecentlyViewed } = useRecentlyViewed();
   const router = useRouter();
@@ -41,6 +43,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
   const handleAddToCart = () => {
     addToCart(product, quantity);
     setAddedToCart(true);
+    openCart();
     setTimeout(() => setAddedToCart(false), 2000);
   };
 
@@ -67,7 +70,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
             <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
               {product.category}
             </p>
-            <h1 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl lg:text-4xl">
+            <h1 className="mt-2 font-serif text-3xl font-medium tracking-tight md:text-4xl lg:text-5xl">
               {product.name}
             </h1>
 

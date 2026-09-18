@@ -1,19 +1,33 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fafafa;
-  --foreground: #1f2937;
-  --primary: #7c3aed;
-  --primary-foreground: #ffffff;
-  --accent: #f59e0b;
-  --accent-foreground: #ffffff;
-  --pink: #ec4899;
-  --muted: #f3f4f6;
-  --muted-foreground: #6b7280;
-  --border: #e5e7eb;
-  --ring: #7c3aed;
-  --card: #ffffff;
-  --radius: 12px;
+  --ivory: #f7f3ec;
+  --cream: #f3eee4;
+  --stone: #e8e2d6;
+  --taupe: #a89b8c;
+  --charcoal: #3a3732;
+  --graphite: #2c2a27;
+  --soft-black: #1c1b19;
+  --forest: #4a5d4e;
+  --olive: #5f6248;
+  --slate: #5b6a78;
+  --navy: #3d4a5c;
+  --burgundy: #7a4548;
+  --clay: #b57a62;
+  --brown: #7a5c45;
+
+  --background: #f7f3ec;
+  --foreground: #1c1b19;
+  --primary: #3a3732;
+  --primary-foreground: #f7f3ec;
+  --accent: #4a5d4e;
+  --accent-foreground: #f7f3ec;
+  --muted: #efe8dc;
+  --muted-foreground: #6b645a;
+  --border: #ddd4c6;
+  --ring: #4a5d4e;
+  --card: #fbf8f2;
+  --radius: 2px;
 }
 
 @theme inline {
@@ -23,21 +37,36 @@
   --color-primary-foreground: var(--primary-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
-  --color-pink: var(--pink);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
   --color-ring: var(--ring);
   --color-card: var(--card);
-  --font-sans: var(--font-inter);
-  --radius-lg: 12px;
-  --radius-xl: 12px;
+  --color-graphite: var(--graphite);
+  --color-ivory: var(--ivory);
+  --color-forest: var(--forest);
+  --color-clay: var(--clay);
+  --font-sans: var(--font-outfit);
+  --font-serif: var(--font-cormorant);
+  --radius-lg: 2px;
+  --radius-xl: 4px;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  font-family: var(--font-outfit), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+.font-serif {
+  font-family: var(--font-cormorant), "Times New Roman", serif;
 }
 
 @keyframes accordion-down {
@@ -62,10 +91,12 @@ body {
   margin-top: 1rem;
 }
 
-html {
-  scroll-behavior: smooth;
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
 }
 
-body {
-  overflow-x: hidden;
+::selection {
+  background: var(--forest);
+  color: var(--ivory);
 }
