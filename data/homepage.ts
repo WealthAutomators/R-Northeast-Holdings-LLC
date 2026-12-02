@@ -1,7 +1,7 @@
 import { Feature, HeroSlide, PromoBanner } from "@/types";
 
 export const utilityBarMessage =
-  "Complimentary shipping on orders over $75 · Thoughtfully packed from W Warwick, PA";
+  "Complimentary shipping on orders over $75 · Thoughtfully packed";
 
 export const heroSlides: HeroSlide[] = [
   {
@@ -220,11 +220,11 @@ export const promotionalBanner: PromoBanner = {
 export const aboutSection = {
   title: "Selected, not accumulated.",
   description:
-    "R Northeast Holdings LLC is a contemporary lifestyle shop based in W Warwick, Pennsylvania. We look for objects with honest materials, practical beauty, and a sense of ease — the kind of goods that belong in a well-lived house.",
+    "R Northeast Holdings LLC is a contemporary lifestyle shop. We look for objects with honest materials, practical beauty, and a sense of ease — the kind of goods that belong in a well-lived house.",
   checklist: [
     "Edited assortment across home, table, work, and travel",
     "Materials chosen for daily use, not display cases",
-    "Packed with care from W Warwick, PA",
+    "Packed with care",
     "A support team that answers like a shop, not a call center",
   ],
   buttonText: "Our Story",

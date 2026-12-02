@@ -5,13 +5,6 @@ export const company = {
   description:
     "R Northeast Holdings LLC is a curated destination for modern everyday goods — home, dining, work, travel, and personal essentials chosen for quality, comfort, and quiet design.",
   email: "rnortheastholdingsllc@gmail.com",
-  address: {
-    street: "1001 Julian Dr",
-    city: "W Warwick",
-    state: "PA",
-    zip: "18974",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/rnortheastholdings",
     facebook: "https://facebook.com/rnortheastholdings",

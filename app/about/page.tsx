@@ -25,8 +25,7 @@ export default function AboutPage() {
           </div>
           <PageSection title="Our Story">
             <p>
-              R Northeast Holdings LLC is a contemporary lifestyle shop based at 1001 Julian Dr in W Warwick,
-              Pennsylvania. We gather modern everyday goods — for the table, the desk, the weekend, and the
+              R Northeast Holdings LLC is a contemporary lifestyle shop. We gather modern everyday goods — for the table, the desk, the weekend, and the
               rooms in between — with a preference for honest materials and lasting use.
             </p>
             <p className="mt-4">
@@ -42,7 +41,7 @@ export default function AboutPage() {
             { title: "Thoughtful selection", desc: "An edited assortment across home, table, work, travel, and personal goods." },
             { title: "Quality first", desc: "Materials and construction chosen for daily use, not novelty." },
             { title: "Modern utility", desc: "Objects that earn their place — practical, comfortable, and well designed." },
-            { title: "Everyday living", desc: "Packed from W Warwick, PA, with support that answers like a shop." },
+            { title: "Everyday living", desc: "Packed with care, with support that answers like a shop." },
           ].map(({ title, desc }) => (
             <div key={title} className="border border-border bg-card p-6">
               <h3 className="font-serif text-xl">{title}</h3>

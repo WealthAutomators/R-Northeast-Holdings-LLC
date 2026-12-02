@@ -51,14 +51,6 @@ const jsonLd = {
   name: company.name,
   description: company.description,
   email: company.email,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: company.address.street,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    postalCode: company.address.zip,
-    addressCountry: "US",
-  },
   openingHours: "Mo-Fr 09:00-18:00",
 };
 
